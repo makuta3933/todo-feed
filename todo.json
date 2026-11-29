@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T10:41:50+09:00",
+  "updated": "2026-11-29T10:45:38+09:00",
   "days": [
     {
       "date": "2026-11-22",
@@ -137,17 +137,17 @@
         {
           "title": "たくまは「AI丸投げする方法」の記事の企画会議をしているのか？",
           "category": "important",
-          "done": true
+          "done": false
         },
         {
           "title": "たくまは質問の練習をしているのか？",
           "category": "skim",
-          "done": false
+          "done": true
         },
         {
           "title": "たくまはコインチェックの積立を解約しているのか？",
           "category": "skim",
-          "done": true
+          "done": false
         }
       ]
     }
