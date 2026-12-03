@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:41:46+09:00",
+ "updated": "2026-12-03T19:19:07+09:00",
  "days": [
   {
    "date": "2026-11-22",
@@ -186,6 +186,37 @@
      "title": "たくまは質問の練習をしているのか？",
      "category": "skim",
      "done": true
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "label": "12月4日（金）",
+   "tasks": [
+    {
+     "title": "タクマは枝ノートの改修をしているのか？",
+     "category": "important",
+     "done": false
+    },
+    {
+     "title": "タクマは記録の目標の見直しをしているのか？",
+     "category": "important",
+     "done": false
+    },
+    {
+     "title": "タクマはDotsへの引っ越しを考えているのか？",
+     "category": "important",
+     "done": false
+    },
+    {
+     "title": "タクマはマネーフォワードMEを導入しているのか？",
+     "category": "skim",
+     "done": false
+    },
+    {
+     "title": "タクマはKindleの新しい端末を買っているのか？",
+     "category": "skim",
+     "done": false
     }
    ]
   }
