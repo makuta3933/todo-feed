@@ -1,224 +1,255 @@
 {
- "updated": "2026-12-03T19:19:07+09:00",
- "days": [
-  {
-   "date": "2026-11-22",
-   "label": "11月22日（日）",
-   "tasks": [
+  "updated": "2026-12-03T19:30:03+09:00",
+  "days": [
     {
-     "title": "たくまは記事構成の企画会議をやっているのか？",
-     "category": "important",
-     "done": true
+      "date": "2026-11-22",
+      "label": "11月22日（日）",
+      "tasks": [
+        {
+          "title": "たくまは記事構成の企画会議をやっているのか？",
+          "category": "important",
+          "done": true
+        },
+        {
+          "title": "たくまはモッピーのポイントを引き出しているのか？",
+          "category": "skim",
+          "done": true
+        },
+        {
+          "title": "たくまは美容室の時間をToDoリストに入れているのか？",
+          "category": "skim",
+          "done": true
+        },
+        {
+          "title": "たくまはGmailを追加で接続できるか調べているのか？",
+          "category": "skim",
+          "done": true
+        },
+        {
+          "title": "たくまはChatGPTのチャットとワークの制限の違いを調べているのか？",
+          "category": "skim",
+          "done": true
+        },
+        {
+          "title": "たくまは16時ぐらいからClassic6をやっているのか？",
+          "category": "play",
+          "done": false
+        },
+        {
+          "title": "たくまは荷重6kgで5回×3セットと、11kgダンベルでフレンチプレスとショルダープレスを5回×3セットやっているのか？",
+          "category": "life",
+          "done": false
+        }
+      ]
     },
     {
-     "title": "たくまはモッピーのポイントを引き出しているのか？",
-     "category": "skim",
-     "done": true
+      "date": "2026-11-23",
+      "label": "11月23日（月）",
+      "tasks": [
+        {
+          "title": "たくまは14時に美容室へ行っているのか？",
+          "category": "life",
+          "done": false
+        },
+        {
+          "title": "たくまはnoteの記事を完成させているのか？",
+          "category": "important",
+          "done": true
+        },
+        {
+          "title": "たくまはDラボのMCPを導入しているのか？",
+          "category": "important",
+          "done": true
+        },
+        {
+          "title": "たくまは大塚アミさんの100日チャレンジの本の読書メモを残しているのか？",
+          "category": "important",
+          "done": true
+        },
+        {
+          "title": "たくまは隙間時間で『ChatGPTはどのように動いているのか？』を読んでいるのか？",
+          "category": "skim",
+          "done": true
+        }
+      ]
     },
     {
-     "title": "たくまは美容室の時間をToDoリストに入れているのか？",
-     "category": "skim",
-     "done": true
+      "date": "2026-11-27",
+      "label": "11月27日（金）",
+      "tasks": [
+        {
+          "title": "たくまは記事を書く準備をしているのか？",
+          "category": "important",
+          "done": false
+        },
+        {
+          "title": "たくまは認定試験を頑張っているのか？",
+          "category": "important",
+          "done": false
+        },
+        {
+          "title": "たくまは質問の練習をしているのか？",
+          "category": "skim",
+          "done": true
+        },
+        {
+          "title": "たくまはChatGPTのモデルごとの精度をチェックしているのか？",
+          "category": "skim",
+          "done": true
+        },
+        {
+          "title": "たくまは背中のトレーニングを行っているのか？",
+          "category": "life",
+          "done": false
+        }
+      ]
     },
     {
-     "title": "たくまはGmailを追加で接続できるか調べているのか？",
-     "category": "skim",
-     "done": true
+      "date": "2026-11-28",
+      "label": "11月28日（土）",
+      "tasks": [
+        {
+          "title": "たくまはAI疲労の記事を完成させているのか？",
+          "category": "important",
+          "done": true
+        },
+        {
+          "title": "たくまは質問の練習をしているのか？",
+          "category": "skim",
+          "done": true
+        }
+      ]
     },
     {
-     "title": "たくまはChatGPTのチャットとワークの制限の違いを調べているのか？",
-     "category": "skim",
-     "done": true
+      "date": "2026-11-29",
+      "label": "11月29日（日）",
+      "tasks": [
+        {
+          "title": "たくまはAI疲労の記事を公開しているのか？",
+          "category": "important",
+          "done": true
+        },
+        {
+          "title": "たくまは書き出しを調整しているのか？",
+          "category": "important",
+          "done": true
+        },
+        {
+          "title": "たくまは「AI丸投げする方法」の記事の企画会議をしているのか？",
+          "category": "important",
+          "done": false
+        },
+        {
+          "title": "たくまは質問の練習をしているのか？",
+          "category": "skim",
+          "done": true
+        },
+        {
+          "title": "たくまはコインチェックの積立を解約しているのか？",
+          "category": "skim",
+          "done": false
+        }
+      ]
     },
     {
-     "title": "たくまは16時ぐらいからClassic6をやっているのか？",
-     "category": "play",
-     "done": false
+      "date": "2026-11-30",
+      "label": "11月30日（月）",
+      "tasks": [
+        {
+          "title": "たくまは質問の練習をしているのか？",
+          "category": "skim",
+          "done": true
+        }
+      ]
     },
     {
-     "title": "たくまは荷重6kgで5回×3セットと、11kgダンベルでフレンチプレスとショルダープレスを5回×3セットやっているのか？",
-     "category": "life",
-     "done": false
+      "date": "2026-12-01",
+      "label": "12月1日（火）",
+      "tasks": [
+        {
+          "title": "たくまは書き出しを3パターン作っているのか？",
+          "category": "important",
+          "done": true
+        },
+        {
+          "title": "たくまは質問の練習をしているのか？",
+          "category": "skim",
+          "done": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "label": "12月2日（水）",
+      "tasks": [
+        {
+          "title": "たくまは質問の練習をしているのか？",
+          "category": "skim",
+          "done": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "label": "12月3日（木）",
+      "tasks": [
+        {
+          "title": "たくまはタイトルを作って投稿しているのか？",
+          "category": "important",
+          "done": true
+        },
+        {
+          "title": "たくまは質問タスクをしているのか？",
+          "category": "skim",
+          "done": true
+        },
+        {
+          "title": "たくまは帰ってきたら洗濯をしているのか？",
+          "category": "life",
+          "done": true
+        },
+        {
+          "title": "たくまはくらしコンシェルジュの1100円を払っているのか？",
+          "category": "skim",
+          "done": true
+        },
+        {
+          "title": "たくまはVIVANTの映画を予約しているのか？",
+          "category": "skim",
+          "done": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "label": "12月4日（金）",
+      "tasks": [
+        {
+          "title": "タクマは枝ノートの改修をしているのか？",
+          "category": "important",
+          "done": false
+        },
+        {
+          "title": "タクマは記録の目標の見直しをしているのか？",
+          "category": "important",
+          "done": false
+        },
+        {
+          "title": "タクマはDotsへの引っ越しを考えているのか？",
+          "category": "important",
+          "done": false
+        },
+        {
+          "title": "タクマはマネーフォワードMEを導入しているのか？",
+          "category": "skim",
+          "done": false
+        },
+        {
+          "title": "タクマはKindleの新しい端末を買っているのか？",
+          "category": "skim",
+          "done": false
+        }
+      ]
     }
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "label": "11月23日（月）",
-   "tasks": [
-    {
-     "title": "たくまは14時に美容室へ行っているのか？",
-     "category": "life",
-     "done": false
-    },
-    {
-     "title": "たくまはnoteの記事を完成させているのか？",
-     "category": "important",
-     "done": true
-    },
-    {
-     "title": "たくまはDラボのMCPを導入しているのか？",
-     "category": "important",
-     "done": true
-    },
-    {
-     "title": "たくまは大塚アミさんの100日チャレンジの本の読書メモを残しているのか？",
-     "category": "important",
-     "done": true
-    },
-    {
-     "title": "たくまは隙間時間で『ChatGPTはどのように動いているのか？』を読んでいるのか？",
-     "category": "skim",
-     "done": true
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "label": "11月27日（金）",
-   "tasks": [
-    {
-     "title": "たくまは記事を書く準備をしているのか？",
-     "category": "important",
-     "done": false
-    },
-    {
-     "title": "たくまは認定試験を頑張っているのか？",
-     "category": "important",
-     "done": false
-    },
-    {
-     "title": "たくまは質問の練習をしているのか？",
-     "category": "skim",
-     "done": true
-    },
-    {
-     "title": "たくまはChatGPTのモデルごとの精度をチェックしているのか？",
-     "category": "skim",
-     "done": true
-    },
-    {
-     "title": "たくまは背中のトレーニングを行っているのか？",
-     "category": "life",
-     "done": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "label": "11月28日（土）",
-   "tasks": [
-    {
-     "title": "たくまはAI疲労の記事を完成させているのか？",
-     "category": "important",
-     "done": true
-    },
-    {
-     "title": "たくまは質問の練習をしているのか？",
-     "category": "skim",
-     "done": true
-    }
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "label": "11月29日（日）",
-   "tasks": [
-    {
-     "title": "たくまはAI疲労の記事を公開しているのか？",
-     "category": "important",
-     "done": true
-    },
-    {
-     "title": "たくまは書き出しを調整しているのか？",
-     "category": "important",
-     "done": true
-    },
-    {
-     "title": "たくまは「AI丸投げする方法」の記事の企画会議をしているのか？",
-     "category": "important",
-     "done": false
-    },
-    {
-     "title": "たくまは質問の練習をしているのか？",
-     "category": "skim",
-     "done": true
-    },
-    {
-     "title": "たくまはコインチェックの積立を解約しているのか？",
-     "category": "skim",
-     "done": false
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "label": "11月30日（月）",
-   "tasks": [
-    {
-     "title": "たくまは質問の練習をしているのか？",
-     "category": "skim",
-     "done": true
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "label": "12月1日（火）",
-   "tasks": [
-    {
-     "title": "たくまは書き出しを3パターン作っているのか？",
-     "category": "important",
-     "done": true
-    },
-    {
-     "title": "たくまは質問の練習をしているのか？",
-     "category": "skim",
-     "done": true
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "label": "12月2日（水）",
-   "tasks": [
-    {
-     "title": "たくまは質問の練習をしているのか？",
-     "category": "skim",
-     "done": true
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "label": "12月4日（金）",
-   "tasks": [
-    {
-     "title": "タクマは枝ノートの改修をしているのか？",
-     "category": "important",
-     "done": false
-    },
-    {
-     "title": "タクマは記録の目標の見直しをしているのか？",
-     "category": "important",
-     "done": false
-    },
-    {
-     "title": "タクマはDotsへの引っ越しを考えているのか？",
-     "category": "important",
-     "done": false
-    },
-    {
-     "title": "タクマはマネーフォワードMEを導入しているのか？",
-     "category": "skim",
-     "done": false
-    },
-    {
-     "title": "タクマはKindleの新しい端末を買っているのか？",
-     "category": "skim",
-     "done": false
-    }
-   ]
-  }
- ]
+  ]
 }
