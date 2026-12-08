@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:34:00+09:00",
+  "updated": "2026-12-08T11:12:00+09:00",
   "days": [
     {
       "date": "2026-11-22",
@@ -273,6 +273,17 @@
       "tasks": [
         {
           "title": "タクマはAIのアイデアの出し方の企画を作って、無料記事まで書いているのか？",
+          "category": "important",
+          "done": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "label": "12月9日（水）",
+      "tasks": [
+        {
+          "title": "タクマはPMMの最終完成版を作っているのか？",
           "category": "important",
           "done": false
         }
